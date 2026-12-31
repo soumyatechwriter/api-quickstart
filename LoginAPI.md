@@ -1,4 +1,4 @@
-# api-quickstart
+# Login Risk Api
 The Login Risk API from Sensfrx evaluates the risk of a login attempt. It helps identify potentially malicious or suspicious login activity and gives security teams the insights they need to take appropriate action.
 ## Request structure
 - Endpoint: /v1/login
